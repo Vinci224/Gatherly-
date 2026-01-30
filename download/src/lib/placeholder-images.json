@@ -1,0 +1,76 @@
+{
+  "placeholderImages": [
+    {
+      "id": "truth-or-dare",
+      "description": "Abstract lights for Truth or Dare game",
+      "imageUrl": "https://images.unsplash.com/photo-1513346940221-6f673d962e97?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YWJzdHJhY3QlMjBsaWdodHN8ZW58MHx8fHwxNzY3NjY1OTU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract lights"
+    },
+    {
+      "id": "never-have-i-ever",
+      "description": "Group of friends socialising for Never Have I Ever game",
+      "imageUrl": "https://images.unsplash.com/photo-1616189221668-386d14f76678?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxmcmllbmRzJTIwcGFydHl8ZW58MHx8fHwxNzY3NzQxODAxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "friends party"
+    },
+    {
+      "id": "would-you-rather",
+      "description": "Two distinct paths for Would You Rather game",
+      "imageUrl": "https://images.unsplash.com/photo-1725181396038-4cbaf59e5b8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjcm9zc3JvYWQlMjBwYXRofGVufDB8fHx8MTc2Nzc0MTgwMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "crossroad path"
+    },
+    {
+      "id": "hot-takes",
+      "description": "Fiery explosion for Hot Takes game",
+      "imageUrl": "https://images.unsplash.com/photo-1503963325714-4b88d72d7ada?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmaXJlJTIwZXhwbG9zaW9ufGVufDB8fHx8MTc2Nzc0MTgwMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fire explosion"
+    },
+    {
+      "id": "ai-trivia",
+      "description": "Futuristic circuit board for AI Trivia game",
+      "imageUrl": "https://images.unsplash.com/photo-1651340550839-3b295d930048?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjaXJjdWl0JTIwYm9hcmR8ZW58MHx8fHwxNzY3NzAxNzI0fDA&ixlibrb-4.1.0&q=80&w=1080",
+      "imageHint": "circuit board"
+    },
+    {
+      "id": "meme-game",
+      "description": "Funny cat for Meme game",
+      "imageUrl": "https://images.unsplash.com/photo-1592194996308-7b43878e84a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmdW5ueSUyMGNhdHxlbnwwfHx8fDE3Njc3MTgyNDV8MA&ixlibrb-4.1.0&q=80&w=1080",
+      "imageHint": "funny cat"
+    },
+    {
+      "id": "chat-background",
+      "description": "Abstract geometric pattern for chat background",
+      "imageUrl": "https://images.unsplash.com/photo-1605106901227-991bd663255c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxnZW9tZXRyaWMlMjBwYXR0ZXJufGVufDB8fHx8MTc2NzcwNDgyN3ww&ixlibrb-4.1.0&q=80&w=1080",
+      "imageHint": "geometric pattern"
+    },
+    {
+      "id": "create-your-own",
+      "description": "A person writing on a notebook to represent creating something new.",
+      "imageUrl": "https://images.unsplash.com/photo-1517842645767-c6f90415AD90?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3cml0aW5nJTIwaW4lMjBub3RlYm9va3xlbnwwfHx8fDE3MjYxNDQwODR8MA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "writing notebook"
+    },
+    {
+      "id": "spicy-games",
+      "description": "Red chili peppers to represent spicy content",
+      "imageUrl": "https://images.unsplash.com/photo-1583522479528-5e8bbf431947?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxyZWQlMjBjaGlsaSUyMHBlcHBlcnN8ZW58MHx8fHwxNzI4MDkzNzE4fDA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "chili peppers"
+    },
+    {
+      "id": "meme-template",
+      "description": "Distracted boyfriend meme template",
+      "imageUrl": "https://images.unsplash.com/photo-1582387892527-f536ddc0696a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxkaXN0cmFjdGVkJTIwYm95ZnJpZW5kfGVufDB8fHx8MTc2Nzc0ODcwMHww&ixlib-rb-4.1.0&q=80&w=1080",
+      "imageHint": "distracted boyfriend"
+    },
+    {
+      "id": "emoji-game",
+      "description": "A collection of different emojis",
+      "imageUrl": "https://images.unsplash.com/photo-1599908865522-540788645b20?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlbW9qaXN8ZW58MHx8fHwxNzI4MDk4NzE4fDA&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "emojis"
+    },
+    {
+      "id": "red-green-flag",
+      "description": "Red and green flags",
+      "imageUrl": "https://images.unsplash.com/photo-1618398129789-9e8a60515152?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyZWQlMjBhbmQlMjBncmVlbiUyMGZsYWdzfGVufDB8fHx8MTcyODA5ODc3N3ww&ixlib=rb-4.0.3&q=80&w=1080",
+      "imageHint": "red green flags"
+    }
+  ]
+}
